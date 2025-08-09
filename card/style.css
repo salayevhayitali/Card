@@ -1,0 +1,134 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+li{
+  list-style: none;
+}
+
+.li{
+  list-style: none;
+}
+
+.container-ul {
+  background-color:#1A2273;
+  padding: 50px;
+  background-color:white ;
+  border-radius: 50px;
+}
+
+
+.container_ul_li {
+  padding: 50px;
+  display:inline-block;
+}
+.container_ul_li_img {
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border-color: midnightblue  ;
+}
+
+.container_ul_li_h2{
+  font-size: 40px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.container_ul_li_h3{
+  font-size: 22px;
+  text-align: center;
+  margin-bottom:20px;
+}
+.container_ul_li_p{
+  text-align: center;
+  margin-bottom: 20px;
+}
+.container_ul_li_ul{
+  margin-left: 40px;
+}
+
+.ul_li{
+  display: inline-block;
+  margin-bottom:20px;
+}
+.contact{
+  text-decoration: none;
+  margin-left: 30px;
+  color: white;
+  background-color: black;
+  padding: 10px 50px;
+  text-align: center;
+  border-radius: 15px;
+}
+.icon{
+  height: 30px;
+}
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+li{
+  list-style: none;
+}
+
+.li{
+  list-style: none;
+}
+
+.container-ul {
+  background-color:#1A2273;
+  padding: 50px;
+  background-color:white ;
+  border-radius: 50px;
+}
+
+
+.container_ul_li {
+  padding: 50px;
+  display: inline-block;
+}
+.container_ul_li_img {
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border-color: midnightblue  ;
+}
+
+.container_ul_li_h2{
+  font-size: 40px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.container_ul_li_h3{
+  font-size: 22px;
+  text-align: center;
+  margin-bottom:20px;
+}
+.container_ul_li_p{
+  text-align: center;
+  margin-bottom: 20px;
+}
+.container_ul_li_ul{
+  margin-left: 40px;
+}
+
+.ul_li{
+  display: inline-block;
+  margin-bottom:20px;
+}
+.contact{
+  text-decoration: none;
+  margin-left: 30px;
+  color: white;
+  background-color:red;
+  padding: 10px 50px;
+  text-align: center;
+  border-radius: 15px;
+}
+.icon{
+  height: 30px;
+}
